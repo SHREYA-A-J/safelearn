@@ -5,8 +5,7 @@ SafeLearn is an AI-powered web platform designed to educate students, teachers, 
 The platform helps users understand how to respond to emergencies such as fires, floods, earthquakes, and other disasters in a safe and engaging way.
 
 ## Live Demo
-https://safelearn-kappa.vercel.app/
-
+https://safelearn-indol.vercel.app/
 ## Features
 
 - AI-powered chatbot for disaster preparedness guidance
